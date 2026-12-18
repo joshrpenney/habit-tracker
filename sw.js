@@ -1,5 +1,5 @@
-/* Daybook service worker — cache version 2 */
-const CACHE='daybook-shell-v2';
+/* Daybook service worker — cache version 3 */
+const CACHE='daybook-shell-v3';
 const ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icon.svg'];
 
 self.addEventListener('install',event=>{
@@ -24,13 +24,13 @@ self.addEventListener('fetch',event=>{
   if(url.origin!==self.location.origin) return;
   event.respondWith((async()=>{
     const cache=await caches.open(CACHE);
-    const cached=await cache.match(event.request);
-    if(cached) return cached;
     try{
-      const response=await fetch(event.request);
-      if(response.ok) cache.put(event.request,response.clone());
+      const response=await fetch(event.request,{cache:'no-store'});
+      if(response.ok) await cache.put(event.request,response.clone());
       return response;
     }catch(error){
+      const cached=await cache.match(event.request);
+      if(cached) return cached;
       if(event.request.mode==='navigate') return cache.match('./index.html');
       throw error;
     }
