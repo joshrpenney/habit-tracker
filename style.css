@@ -9,3 +9,9 @@ a.nav-item{ text-decoration:none; }
 .mobile-nav a.training-link span{font-size:18px}
 .mobile-nav a.training-link small{font-size:9px}
 .mobile-nav a.training-link:active,.mobile-nav a.training-link:focus{color:var(--gold2)}
+
+/* Stoic Discipline launch link */
+.mobile-nav a.habits-link{border:0;background:transparent;color:#828b7c;display:grid;justify-items:center;align-content:center;gap:4px;text-decoration:none}
+.mobile-nav a.habits-link span{font-size:18px}
+.mobile-nav a.habits-link small{font-size:9px}
+.mobile-nav a.habits-link:active,.mobile-nav a.habits-link:focus{color:var(--gold2)}
