@@ -1,23 +1,23 @@
 # Daybook — Personal Organizer
 
-Daybook is a mobile-first planner for the whole of life: work, travel, family time, chores, reading, language learning, running and strength training.
+Mobile-first planner for work, travel, household tasks, family time, reading, language learning, running and strength training.
 
 ## Features
-- Daily dashboard with progress, agenda and quick task entry.
-- Calendar with month, week and day views.
-- Tasks with date, time, duration, category and repeat pattern.
-- Habit checklist and consistency tracking.
-- Training plans, individual sessions, exercise logging and home-gym / commercial-gym location.
-- Weekly schedule view and editable routines.
-- Local-first storage: changes persist automatically in the browser.
-- Export/import backup as JSON.
-- Installable PWA with offline app shell.
+- Daily dashboard and agenda
+- Month, week and day calendar
+- One-off and recurring tasks
+- Daily habit tracking
+- Running and strength workout templates
+- Home gym, commercial gym and outdoor session locations
+- Weekly routines
+- Local browser storage with backup export/import
+- Installable PWA shell with offline caching
 
 ## Run
-Open `index.html` or use any static server. No build process or package installation required.
+Static app: open `index.html` or serve the repository root. No build step or package installation required.
 
 ## Data
-The app stores data in the browser's local storage. Use Settings → Export backup regularly. Clearing browser storage will remove local data unless a backup has been exported.
+Plans are stored in this browser's localStorage. Export a JSON backup in Settings before switching devices or clearing browser data.
 
-## GitHub Pages
-Enable Pages for the `main` branch, root folder. The app is static and requires no server.
+## Publish
+Enable GitHub Pages on `main`, source folder `/`.
