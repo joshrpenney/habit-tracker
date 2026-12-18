@@ -1,5 +1,5 @@
-/* Daybook service worker — cache version 3 */
-const CACHE='daybook-shell-v3';
+/* Daybook service worker — cache version 4 */
+const CACHE='daybook-shell-v4';
 const ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icon.svg'];
 
 self.addEventListener('install',event=>{
